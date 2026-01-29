@@ -1,0 +1,5 @@
+{
+  "name": "NOAC Pre-Op Evaluator",
+  "description": "A clinical decision support tool for managing Non-Vitamin K Antagonist Oral Anticoagulants (NOAC) in the perioperative period, specifically tailored for Chaophrayayomraj Hospital.",
+  "requestFramePermissions": []
+}
